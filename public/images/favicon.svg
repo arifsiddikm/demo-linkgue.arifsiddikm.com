@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="url(#grad)"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <!-- Chain link icon -->
+  <path d="M26 22c-3.3 0-6 2.7-6 6s2.7 6 6 6h4v-3h-4c-1.65 0-3-1.35-3-3s1.35-3 3-3h4v-3h-4zm6 0v3h4c1.65 0 3 1.35 3 3s-1.35 3-3 3h-4v3h4c3.3 0 6-2.7 6-6s-2.7-6-6-6h-4zm-8 7h16v-2H24v2z" fill="white"/>
+</svg>
